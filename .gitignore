@@ -1,0 +1,32 @@
+# Entornos virtuales y configuración local
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Cachés y archivos compilados de Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de Office y ejecución
+~$*
+*.tmp
+*.log
+
+# Resultados intermedios regenerables
+/salida/
+/salida_horizontal/**/*.pkl
+# Los CSV de resultados y las bases en datos/ pueden versionarse.
