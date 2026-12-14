@@ -1,6 +1,3 @@
-# Versiones del entorno de verificación parcial (Python 3.13.5).
-# No corresponden necesariamente al entorno original de las autoras.
-# Pendiente de validar el análisis 2022 con todos los insumos.
 numpy==2.3.5
 pandas==2.2.3
 openpyxl==3.1.5
